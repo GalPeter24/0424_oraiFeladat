@@ -1,0 +1,9 @@
+C:\Users\gal.peter\source\repos\autok_mozgasa\autok_mozgasa\bin\Debug\autok_mozgasa.exe.config
+C:\Users\gal.peter\source\repos\autok_mozgasa\autok_mozgasa\bin\Debug\autok_mozgasa.exe
+C:\Users\gal.peter\source\repos\autok_mozgasa\autok_mozgasa\bin\Debug\autok_mozgasa.pdb
+C:\Users\gal.peter\source\repos\autok_mozgasa\autok_mozgasa\obj\Debug\autok_mozgasa.csproj.AssemblyReference.cache
+C:\Users\gal.peter\source\repos\autok_mozgasa\autok_mozgasa\obj\Debug\autok_mozgasa.csproj.CoreCompileInputs.cache
+C:\Users\gal.peter\source\repos\autok_mozgasa\autok_mozgasa\obj\Debug\autok_mozgasa.exe
+C:\Users\gal.peter\source\repos\autok_mozgasa\autok_mozgasa\obj\Debug\autok_mozgasa.pdb
+C:\Users\gal.peter\source\repos\autok_mozgasa\autok_mozgasa\bin\Debug\jeladas.txt
+C:\Users\gal.peter\source\repos\autok_mozgasa\autok_mozgasa\obj\Debug\autok_mozgasa.exe.config
