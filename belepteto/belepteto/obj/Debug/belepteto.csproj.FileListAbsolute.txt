@@ -1,0 +1,9 @@
+C:\Users\gal.peter\source\repos\belepteto\belepteto\bin\Debug\belepteto.exe.config
+C:\Users\gal.peter\source\repos\belepteto\belepteto\bin\Debug\belepteto.exe
+C:\Users\gal.peter\source\repos\belepteto\belepteto\bin\Debug\belepteto.pdb
+C:\Users\gal.peter\source\repos\belepteto\belepteto\obj\Debug\belepteto.csproj.AssemblyReference.cache
+C:\Users\gal.peter\source\repos\belepteto\belepteto\obj\Debug\belepteto.csproj.CoreCompileInputs.cache
+C:\Users\gal.peter\source\repos\belepteto\belepteto\obj\Debug\belepteto.exe
+C:\Users\gal.peter\source\repos\belepteto\belepteto\obj\Debug\belepteto.pdb
+C:\Users\gal.peter\source\repos\belepteto\belepteto\bin\Debug\bedat.txt
+C:\Users\gal.peter\source\repos\belepteto\belepteto\obj\Debug\belepteto.exe.config
